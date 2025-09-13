@@ -1,0 +1,85 @@
+body { 
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card { 
+    background-color: white;
+    padding: 10px;
+    box-shadow: 0 0 5px lightgray;
+}
+
+.card-content { 
+    border: 2px solid black;
+    padding: 10px;
+    width: 300px;
+    box-sizing: border-box;
+}
+
+/* Title  */
+.title-deed { 
+    background-color: #f7e62f; 
+    border: 2px solid black;
+    text-align: center;
+    padding: 6px 4px;
+    margin-bottom: 5px;
+    font-family: "Copperplate Gothic", Copperplate, "Times New Roman", serif;
+
+}
+
+.title-deed h3, .title-deed h4 {
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* Prices */
+.prices-apart {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.prices-apart div {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 4px;
+}
+
+.prices-together {
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.type {
+    text-align: left;
+    padding-left: 30px;
+}
+
+.price {
+    text-align: right;
+    padding-right: 30px;
+}
+
+/* Fineprint */
+.fineprint {
+    font-size: 10px;
+    line-height: 1.4;
+    margin-top: 10px;
+}
+
+.fineprint p { 
+    margin: 0;
+    font-size: 11px;
+}
+
+#copyright { 
+    text-align: center;
+}
